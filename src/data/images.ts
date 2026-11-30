@@ -428,6 +428,13 @@ export const blogImages = {
       es: 'Una mujer embarazada sosteniendo su vientre con ambas manos.',
     },
   },
+  multipleSclerosis: {
+    src: '/images/blog/multiple-sclerosis.jpg',
+    alt: {
+      en: 'A clinician watching a patient practice walking between parallel bars.',
+      es: 'Un clínico observando a una paciente practicar la marcha entre barras paralelas.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
