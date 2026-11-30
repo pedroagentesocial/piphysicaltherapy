@@ -421,6 +421,13 @@ export const blogImages = {
       es: 'Un terapeuta ayudando a un hombre mayor con un ejercicio de brazos.',
     },
   },
+  pregnancyPelvicGirdlePain: {
+    src: '/images/blog/pregnancy-pelvic-girdle-pain.jpg',
+    alt: {
+      en: 'A pregnant woman holding her belly with both hands.',
+      es: 'Una mujer embarazada sosteniendo su vientre con ambas manos.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
