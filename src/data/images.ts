@@ -435,6 +435,13 @@ export const blogImages = {
       es: 'Un clínico observando a una paciente practicar la marcha entre barras paralelas.',
     },
   },
+  strokeRehabilitation: {
+    src: '/images/blog/stroke-rehabilitation.jpg',
+    alt: {
+      en: 'A therapist guiding a patient through an arm exercise with a flexible bar.',
+      es: 'Un terapeuta guiando a una paciente en un ejercicio de brazos con una barra flexible.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
