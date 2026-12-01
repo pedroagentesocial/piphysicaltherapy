@@ -442,6 +442,13 @@ export const blogImages = {
       es: 'Un terapeuta guiando a una paciente en un ejercicio de brazos con una barra flexible.',
     },
   },
+  peripheralArteryDisease: {
+    src: '/images/blog/peripheral-artery-disease-claudication.jpg',
+    alt: {
+      en: 'An older man walking along a lakeside path under a tree.',
+      es: 'Un hombre mayor caminando por un sendero junto a un lago, bajo un árbol.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
