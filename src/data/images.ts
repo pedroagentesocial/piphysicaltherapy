@@ -456,6 +456,13 @@ export const blogImages = {
       es: 'Una radiografía del hombro y del hueso del brazo.',
     },
   },
+  spondylolysisYoungAthletes: {
+    src: '/images/blog/spondylolysis-young-athletes.jpg',
+    alt: {
+      en: 'A young gymnast doing a handstand on the balance beam during a meet.',
+      es: 'Una joven gimnasta haciendo una parada de manos en la viga de equilibrio durante una competencia.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
