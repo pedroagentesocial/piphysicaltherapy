@@ -2,6 +2,7 @@
 title: '¿Necesita un referido para ver a un fisioterapeuta en Utah?'
 description: 'La ley de Utah le permite empezar terapia física sin un referido médico. Lo que dice la ley, cómo lo manejan Medicare y los seguros privados, y qué muestra la investigación.'
 translationKey: direct-access-utah
+category: general
 pubDate: 2026-10-29
 image: accident
 sources:

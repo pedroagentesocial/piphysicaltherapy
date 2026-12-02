@@ -3,6 +3,7 @@ title: 'Terapia física después de un derrame cerebral: cómo se recuperan la m
 seoTitle: 'Rehabilitación después de un derrame cerebral: qué funciona'
 description: 'La terapia física ayuda a recuperar la independencia, la marcha y el uso del brazo después de un derrame cerebral. Qué encontraron los estudios sobre cuándo empezar, cuánta práctica hace falta, la caminadora, la terapia de restricción del lado sano y el ejercicio.'
 translationKey: stroke-rehabilitation
+category: neuro
 pubDate: 2026-12-01
 image: strokeRehabilitation
 sources:

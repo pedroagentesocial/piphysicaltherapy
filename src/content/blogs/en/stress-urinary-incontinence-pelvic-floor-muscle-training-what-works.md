@@ -3,6 +3,7 @@ title: 'Leaking when you cough, laugh or jump: what pelvic floor muscle training
 seoTitle: 'Stress incontinence: what pelvic floor training can do'
 description: 'Leaking urine when you cough or sneeze is common, but it is not something you just have to live with. What trials show about pelvic floor muscle training, bladder training and weight loss, and how a program works.'
 translationKey: urinary-incontinence
+category: women
 pubDate: 2026-11-24
 image: clinic
 sources:

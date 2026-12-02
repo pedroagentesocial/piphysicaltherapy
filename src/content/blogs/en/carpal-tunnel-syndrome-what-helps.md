@@ -2,6 +2,7 @@
 title: 'Carpal tunnel syndrome: what causes the tingling, what helps and when surgery makes sense'
 description: 'Carpal tunnel syndrome causes numbness and tingling in the hand, often at night. What the research says about work, typing, splints, injections, hand therapy and surgery, and the signs that you should not wait.'
 translationKey: carpal-tunnel
+category: shoulder-hand
 pubDate: 2026-11-12
 image: carpalTunnel
 sources:

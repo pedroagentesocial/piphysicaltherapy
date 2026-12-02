@@ -2,6 +2,7 @@
 title: 'Periostitis tibial o "shin splints": qué la causa, cuánto tarda y cómo distinguirla de una fractura por estrés'
 description: 'El dolor en la espinilla al correr es una de las lesiones más comunes de los corredores. Lo que dice la investigación sobre los factores de riesgo, el tiempo de recuperación, el regreso gradual a correr, las ondas de choque y las plantillas, y las señales de una fractura por estrés.'
 translationKey: shin-splints
+category: foot-ankle
 pubDate: 2026-11-14
 image: shinSplints
 sources:

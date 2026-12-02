@@ -3,6 +3,7 @@ title: 'Diástasis de rectos después del embarazo: qué tan común es la separa
 seoTitle: 'Diástasis de rectos tras el embarazo: qué logra el ejercicio'
 description: 'La separación de los músculos del abdomen después del embarazo es muy común y muchas veces se reduce sola. Qué encontraron los estudios sobre cuánto dura, si los abdominales están prohibidos y cuándo se considera operar.'
 translationKey: diastasis-recti
+category: women
 pubDate: 2026-11-25
 image: diastasisRecti
 sources:

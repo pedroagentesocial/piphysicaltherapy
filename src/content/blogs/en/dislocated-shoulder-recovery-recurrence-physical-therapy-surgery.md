@@ -2,6 +2,7 @@
 title: 'Dislocated shoulder: recovery, the risk of it happening again, and when surgery makes sense'
 description: 'After a first shoulder dislocation, how long recovery takes, who is most likely to dislocate again, what a sling can and cannot do, and what trials found about physical therapy and surgery.'
 translationKey: shoulder-dislocation
+category: shoulder-hand
 pubDate: 2026-11-18
 image: shoulderDislocation
 sources:

@@ -2,6 +2,7 @@
 title: 'Distensión de isquiotibiales: cuánto tarda, la rehabilitación que funciona y cómo evitar que regrese'
 description: 'Las distensiones de isquiotibiales están entre las lesiones deportivas más comunes, y regresan con frecuencia. Lo que dice la investigación sobre el tiempo de recuperación, los ejercicios que aceleran el regreso al deporte, las inyecciones y las señales de alerta de un desgarro del tendón.'
 translationKey: hamstring-strain
+category: hip
 pubDate: 2026-11-09
 image: process
 sources:

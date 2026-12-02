@@ -2,6 +2,7 @@
 title: 'Thumb arthritis: what helps pain at the base of the thumb, from splints and exercise to surgery'
 description: 'Arthritis at the base of the thumb makes jars, keys and pinching painful. What the research says about splints, hand exercises, gels, injections and surgery, and what to expect over time.'
 translationKey: thumb-arthritis
+category: shoulder-hand
 pubDate: 2026-11-20
 image: thumbArthritis
 sources:

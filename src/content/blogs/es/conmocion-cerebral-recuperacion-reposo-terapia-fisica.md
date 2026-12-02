@@ -2,6 +2,7 @@
 title: 'Conmoción cerebral: cómo es la recuperación, por qué ya no se indica reposo estricto y cómo ayuda la terapia física'
 description: 'La mayoría de las personas se siente mejor de una conmoción en semanas, y descansar en un cuarto oscuro ya no es el consejo. Lo que dice la investigación, cómo ayuda la terapia física y las señales de peligro.'
 translationKey: concussion
+category: neuro
 pubDate: 2026-11-05
 image: concussion
 sources:

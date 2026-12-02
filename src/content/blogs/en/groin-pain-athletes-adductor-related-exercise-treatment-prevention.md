@@ -3,6 +3,7 @@ title: 'Groin pain in athletes: adductor-related pain, the exercise program that
 seoTitle: 'Groin pain in athletes: adductor pain, rehab and prevention'
 description: 'Groin pain is common in soccer and other sports that kick, sprint and change direction. How it is classified, what trials found for active training and how a single adductor exercise cut groin problems by 41%.'
 translationKey: groin-pain-athletes
+category: hip
 pubDate: 2026-11-25
 image: groinPainAthletes
 sources:

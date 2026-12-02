@@ -3,6 +3,7 @@ title: 'Pelvic girdle pain in pregnancy: pain in the back of the pelvis or the p
 seoTitle: 'Pelvic girdle pain in pregnancy: what helps and how long it lasts'
 description: 'Pelvic girdle pain causes pain over the back of the pelvis or the pubic bone during and after pregnancy. How common it is, how it is diagnosed and what studies found for exercise, pelvic belts, acupuncture and physical therapy.'
 translationKey: pregnancy-pelvic-girdle-pain
+category: women
 pubDate: 2026-11-30
 image: pregnancyPelvicGirdlePain
 sources:

@@ -2,6 +2,7 @@
 title: 'Frozen shoulder: how long it lasts, who gets it and what actually helps'
 description: 'Frozen shoulder can take a year or more to settle, and it is more common with diabetes. What the research says about steroid injections, physical therapy, gentle versus aggressive stretching and surgery.'
 translationKey: frozen-shoulder
+category: shoulder-hand
 pubDate: 2026-11-12
 image: frozenShoulder
 sources:

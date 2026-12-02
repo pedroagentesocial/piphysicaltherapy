@@ -3,6 +3,7 @@ title: 'Hombro roto: cabestrillo o cirugía para la fractura de húmero proximal
 seoTitle: 'Hombro roto: ¿cabestrillo o cirugía para la fractura de húmero?'
 description: 'La fractura en la parte de arriba del hueso del brazo es una de las fracturas más comunes en los adultos mayores. Qué encontraron los estudios sobre la cirugía frente al cabestrillo, cuándo empezar a mover el hombro y lo que aporta la terapia física a la recuperación.'
 translationKey: proximal-humerus-fracture
+category: shoulder-hand
 pubDate: 2026-12-02
 image: proximalHumerusFracture
 sources:

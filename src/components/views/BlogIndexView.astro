@@ -3,10 +3,12 @@ import Breadcrumbs from '../Breadcrumbs.astro';
 import Img from '../Img.astro';
 import CtaBand from '../CtaBand.astro';
 import BlogPager from '../BlogPager.astro';
+import BlogFilters from '../BlogFilters.astro';
 import { getLangFromUrl, useTranslations } from '../../i18n/utils';
 import { hrefFor } from '../../i18n/routes';
 import { localeTags } from '../../i18n/config';
 import { postHref, readingMinutes, type Post } from '../../lib/blog';
+import { categoryCounts, categoryLabel } from '../../lib/blogCategories';
 
 interface Props {
   posts: Post[];
@@ -14,6 +16,12 @@ interface Props {
 const { posts } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
+/* Categorias para los filtros (las mas usadas primero) y texto de busqueda
+   normalizado (minusculas, sin acentos) de cada tarjeta. */
+const categories = categoryCounts(posts, lang);
+const norm = (s: string) =>
+  s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/\s+/g, ' ').trim();
+const searchText = (p: Post) => norm([p.data.title, p.data.description, categoryLabel(p, lang)].join(' '));
 const dateFmt = new Intl.DateTimeFormat(localeTags[lang], { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 ---
 
@@ -29,9 +37,17 @@ const dateFmt = new Intl.DateTimeFormat(localeTags[lang], { year: 'numeric', mon
   {posts.length === 0 ? (
     <p class="text-ink-soft">{t.blog.empty}</p>
   ) : (
+    <BlogFilters locale={lang === 'es' ? 'es' : 'en'} categories={categories} total={posts.length} />
+  )}
+  {posts.length > 0 && (
     <ul role="list" class="grid gap-6 sm:grid-cols-2" data-blog-grid>
       {posts.map((post, i) => (
-        <li class="reveal" data-blog-card style={`--reveal-delay:${(i % 2) * 70}ms`}>
+        <li
+          class="reveal"
+          data-blog-card
+          data-category={categoryLabel(post, lang)}
+          data-search={searchText(post)}
+          style={`--reveal-delay:${(i % 2) * 70}ms`}>
           <a
             href={postHref(post)}
             class="group flex h-full flex-col overflow-hidden rounded-3xl border border-ink/10 bg-paper transition-all duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-lift)]"

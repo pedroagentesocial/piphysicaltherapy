@@ -3,6 +3,7 @@ title: 'Síndrome de la banda iliotibial: por qué le duele la parte de afuera d
 seoTitle: 'Síndrome de la banda iliotibial al correr: causas y tratamiento'
 description: 'El síndrome de la banda iliotibial es la causa más común de dolor en la parte de afuera de la rodilla en corredores. Qué lo causa, por qué estirar la banda no es la solución y qué dice la investigación sobre fortalecer la cadera.'
 translationKey: it-band-syndrome
+category: knee
 pubDate: 2026-11-26
 image: itBandSyndrome
 sources:

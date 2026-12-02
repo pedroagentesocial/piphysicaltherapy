@@ -2,6 +2,7 @@
 title: 'Tennis elbow: what works, what doesn’t and how long it takes'
 description: 'Most tennis elbow improves within a year, but the treatment you choose can change the ride. What trials show about exercise, physical therapy, steroid and PRP injections, braces and surgery.'
 translationKey: tennis-elbow
+category: shoulder-hand
 pubDate: 2026-11-05
 image: tennisElbow
 sources:

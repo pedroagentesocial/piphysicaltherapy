@@ -3,6 +3,7 @@ title: 'Esclerosis múltiple y ejercicio: ¿es seguro y qué puede hacer la tera
 seoTitle: 'Esclerosis múltiple: ejercicio y terapia física que funcionan'
 description: 'El ejercicio es seguro para la mayoría de las personas con esclerosis múltiple y puede aliviar la fatiga, aumentar la fuerza y mejorar el equilibrio. Qué encontraron los estudios sobre recaídas, caídas, la marcha y cuánto ejercicio conviene hacer.'
 translationKey: multiple-sclerosis-exercise
+category: neuro
 pubDate: 2026-11-30
 image: multipleSclerosis
 sources:

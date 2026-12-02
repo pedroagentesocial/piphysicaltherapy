@@ -2,6 +2,7 @@
 title: 'Falls in older adults: how exercise and physical therapy help prevent them'
 description: 'About 1 in 4 adults 65 and older falls every year, but falls can be prevented. What CDC and Utah data show, and which exercises the research says actually work.'
 translationKey: fall-prevention
+category: general
 pubDate: 2026-10-30
 image: fallPrevention
 sources:

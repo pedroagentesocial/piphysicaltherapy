@@ -3,6 +3,7 @@ title: 'Dolor de cintura pélvica en el embarazo: dolor atrás de la pelvis o en
 seoTitle: 'Dolor pélvico en el embarazo: qué ayuda y cuánto dura'
 description: 'El dolor de cintura pélvica causa dolor en la parte de atrás de la pelvis o en el pubis durante y después del embarazo. Qué tan común es, cómo se diagnostica y qué encontraron los estudios sobre ejercicio, cinturones pélvicos, acupuntura y terapia física.'
 translationKey: pregnancy-pelvic-girdle-pain
+category: women
 pubDate: 2026-11-30
 image: pregnancyPelvicGirdlePain
 sources:

@@ -2,6 +2,7 @@
 title: 'Do you need a referral to see a physical therapist in Utah?'
 description: 'Utah law lets you start physical therapy without a doctor’s referral. What the statute says, how Medicare and private insurance handle it, and what the research shows.'
 translationKey: direct-access-utah
+category: general
 pubDate: 2026-10-29
 image: accident
 sources:

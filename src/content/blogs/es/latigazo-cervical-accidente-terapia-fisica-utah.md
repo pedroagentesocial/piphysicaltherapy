@@ -2,6 +2,7 @@
 title: 'Latigazo cervical después de un accidente de auto: cómo es la recuperación y cómo ayuda el PIP de Utah'
 description: 'Cómo se clasifica el latigazo cervical, cómo suele ser la recuperación, qué recomiendan las guías de terapia física y cómo paga la atención el seguro PIP sin culpa de Utah.'
 translationKey: whiplash-utah
+category: back-neck
 pubDate: 2026-10-29
 image: whiplashUtah
 sources:

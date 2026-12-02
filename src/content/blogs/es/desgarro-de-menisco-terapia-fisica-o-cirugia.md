@@ -2,6 +2,7 @@
 title: 'Desgarro de menisco: ¿terapia física o cirugía? Lo que muestran de verdad los ensayos'
 description: 'Los desgarros de menisco son muy comunes en la resonancia magnética, incluso en rodillas que no duelen. Lo que encontraron los ensayos grandes al comparar la cirugía artroscópica con la terapia física y con una cirugía simulada, y las señales de que una rodilla sí necesita un cirujano.'
 translationKey: meniscus-tear
+category: knee
 pubDate: 2026-11-14
 image: rehab
 sources:

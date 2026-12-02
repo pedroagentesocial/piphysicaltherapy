@@ -2,6 +2,7 @@
 title: 'Headaches that start in the neck: what physical therapy can and cannot do'
 description: 'Tension-type and neck-related (cervicogenic) headaches are common, and some respond to physical therapy. What the research says about manual therapy, exercise and dry needling, how painkillers can backfire, and when a headache is an emergency.'
 translationKey: neck-headache
+category: back-neck
 pubDate: 2026-11-10
 image: neckHeadache
 sources:

@@ -2,6 +2,7 @@
 title: 'Broken hip: recovery after hip fracture surgery and how rehab helps you walk again'
 description: 'Most hip fractures happen in falls after 65 and need surgery. What recovery really looks like, why getting up early matters, what exercise trials found and how to lower the risk of another fracture.'
 translationKey: hip-fracture
+category: hip
 pubDate: 2026-11-20
 image: hipFracture
 sources:

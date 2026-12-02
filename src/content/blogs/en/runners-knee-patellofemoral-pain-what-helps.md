@@ -2,6 +2,7 @@
 title: 'Runner’s knee: why the front of your knee hurts and what actually helps'
 description: 'Runner’s knee is common, and it does not only affect runners. What the research says about exercise, changing your training, shoe inserts, tape, braces and surgery, and how long recovery can take.'
 translationKey: runners-knee
+category: knee
 pubDate: 2026-11-06
 image: runnersKnee
 sources:

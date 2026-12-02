@@ -3,6 +3,7 @@ title: 'Morton''s neuroma: burning pain in the ball of the foot, and what shoes,
 seoTitle: 'Morton''s neuroma: ball of foot pain, shoes, injection, surgery'
 description: 'Morton''s neuroma causes burning pain between the toes, or the feeling of walking on a pebble. How it is diagnosed and what studies found for footwear changes, injections, manual therapy and surgery.'
 translationKey: mortons-neuroma
+category: foot-ankle
 pubDate: 2026-11-27
 image: mortonsNeuroma
 sources:

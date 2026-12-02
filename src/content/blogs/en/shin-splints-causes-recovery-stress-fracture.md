@@ -2,6 +2,7 @@
 title: 'Shin splints: what causes them, how long they take and how to tell them from a stress fracture'
 description: 'Shin splints are one of the most common running injuries. What the research says about risk factors, recovery time, graded return to running, shockwave and insoles, and the warning signs of a stress fracture.'
 translationKey: shin-splints
+category: foot-ankle
 pubDate: 2026-11-14
 image: shinSplints
 sources:

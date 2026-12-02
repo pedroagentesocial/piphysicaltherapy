@@ -2,6 +2,7 @@
 title: 'Hamstring strain: how long it takes, the rehab that works and how to keep it from coming back'
 description: 'Hamstring strains are among the most common sports injuries, and they come back often. What the research says about recovery time, the exercises that speed return to sport, injections, and the warning signs of a tendon tear.'
 translationKey: hamstring-strain
+category: hip
 pubDate: 2026-11-09
 image: process
 sources:

@@ -2,6 +2,7 @@
 title: 'Fascitis plantar y dolor de talón: qué funciona, qué no y cuánto tarda'
 description: 'Ese dolor agudo en los primeros pasos de la mañana suele ser fascitis plantar. Lo que recomienda la guía de 2023, lo que dicen los estudios sobre plantillas e inyecciones, y cuándo revisarse.'
 translationKey: plantar-fasciitis
+category: foot-ankle
 pubDate: 2026-11-04
 image: plantarFasciitis
 sources:

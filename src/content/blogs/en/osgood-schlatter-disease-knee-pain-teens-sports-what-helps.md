@@ -3,6 +3,7 @@ title: 'Osgood-Schlatter disease: why your teen''s knee hurts below the kneecap 
 seoTitle: 'Osgood-Schlatter disease in teens: causes, rehab and recovery'
 description: 'Osgood-Schlatter disease causes pain and a bump below the kneecap in active teens. Who gets it, how long it lasts and why the research points to load management and strengthening rather than just rest.'
 translationKey: osgood-schlatter
+category: knee
 pubDate: 2026-11-27
 image: osgoodSchlatter
 sources:

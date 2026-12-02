@@ -3,6 +3,7 @@ title: 'Clavícula rota: cabestrillo o cirugía, cuánto tarda en sanar y cómo 
 seoTitle: 'Clavícula rota: cabestrillo o cirugía, tiempos y rehabilitación'
 description: 'La mayoría de las clavículas rotas sanan con un cabestrillo. Qué encontraron los ensayos que compararon el cabestrillo con la cirugía, cuánto tarda en sanar, cuándo mover el hombro y qué señales requieren atención urgente.'
 translationKey: clavicle-fracture
+category: shoulder-hand
 pubDate: 2026-11-23
 image: clavicleFracture
 sources:

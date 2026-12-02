@@ -3,6 +3,7 @@ title: 'Broken collarbone: sling or surgery, how long it takes to heal and how r
 seoTitle: 'Broken collarbone: sling or surgery, healing time and rehab'
 description: 'Most broken collarbones heal in a sling. What trials found comparing a sling with surgery, how long healing takes, when to start moving the shoulder and which signs need care fast.'
 translationKey: clavicle-fracture
+category: shoulder-hand
 pubDate: 2026-11-23
 image: clavicleFracture
 sources:

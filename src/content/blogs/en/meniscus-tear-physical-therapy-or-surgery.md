@@ -2,6 +2,7 @@
 title: 'Meniscus tear: physical therapy or surgery? What the trials actually show'
 description: 'Meniscus tears are very common on MRI, even in knees that do not hurt. What large trials found when they compared arthroscopic surgery with physical therapy and sham surgery, and the signs that a knee does need a surgeon.'
 translationKey: meniscus-tear
+category: knee
 pubDate: 2026-11-14
 image: rehab
 sources:

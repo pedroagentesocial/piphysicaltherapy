@@ -2,6 +2,7 @@
 title: 'Shoulder pain and the rotator cuff: what the evidence says about exercise vs. surgery'
 description: 'Rotator cuff problems cause most shoulder pain. What placebo-controlled surgery trials, guidelines and long-term studies say about exercise, surgery and when to get checked.'
 translationKey: shoulder-rotator-cuff
+category: shoulder-hand
 pubDate: 2026-10-30
 image: shoulderRotatorCuff
 sources:

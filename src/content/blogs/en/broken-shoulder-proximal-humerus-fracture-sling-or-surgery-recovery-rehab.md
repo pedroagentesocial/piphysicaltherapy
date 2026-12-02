@@ -3,6 +3,7 @@ title: 'Broken shoulder: sling or surgery for a proximal humerus fracture, and h
 seoTitle: 'Broken shoulder (proximal humerus fracture): sling or surgery?'
 description: 'A fracture at the top of the arm bone is one of the most common broken bones in older adults. What studies found about surgery versus a sling, how soon to start moving the shoulder and what physical therapy adds to recovery.'
 translationKey: proximal-humerus-fracture
+category: shoulder-hand
 pubDate: 2026-12-02
 image: proximalHumerusFracture
 sources:

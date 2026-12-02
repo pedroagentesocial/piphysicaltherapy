@@ -3,6 +3,7 @@ title: 'Neuroma de Morton: dolor ardiente en la planta del pie y lo que pueden h
 seoTitle: 'Neuroma de Morton: dolor en la planta del pie y tratamiento'
 description: 'El neuroma de Morton causa dolor ardiente entre los dedos del pie o la sensación de pisar una piedrita. Cómo se diagnostica y qué encontraron los estudios sobre calzado, inyecciones, terapia manual y cirugía.'
 translationKey: mortons-neuroma
+category: foot-ankle
 pubDate: 2026-11-27
 image: mortonsNeuroma
 sources:

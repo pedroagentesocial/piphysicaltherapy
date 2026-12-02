@@ -2,6 +2,7 @@
 title: 'Artritis del pulgar: qué ayuda con el dolor en la base del pulgar, desde la férula y el ejercicio hasta la cirugía'
 description: 'La artritis en la base del pulgar hace que abrir frascos, girar llaves o hacer pinza duela. Qué dice la investigación sobre férulas, ejercicios de mano, geles, inyecciones y cirugía, y qué esperar con el tiempo.'
 translationKey: thumb-arthritis
+category: shoulder-hand
 pubDate: 2026-11-20
 image: thumbArthritis
 sources:

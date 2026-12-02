@@ -2,6 +2,7 @@
 title: 'Dolor en el costado de la cadera: por qué casi nunca es bursitis y qué ayuda de verdad'
 description: 'El dolor en la parte de afuera de la cadera, que muchos llaman bursitis de cadera, suele venir de los tendones de los glúteos. Lo que encontró un ensayo grande al comparar ejercicio y educación con una inyección de esteroides y con esperar, cuánto dura y las señales de alerta.'
 translationKey: lateral-hip-pain
+category: hip
 pubDate: 2026-11-16
 image: heroHome
 sources:

@@ -3,6 +3,7 @@ title: 'Párkinson y ejercicio: qué muestran los ensayos, qué tipos ayudan y c
 seoTitle: 'Párkinson y ejercicio: qué funciona y cómo empezar'
 description: 'El ejercicio es una de las cosas más útiles que puede hacer si tiene párkinson. Qué encontraron los ensayos de caminadora, bicicleta, taichí, baile y equilibrio, cuánto ejercicio buscar y cómo empezar con seguridad.'
 translationKey: parkinsons-disease
+category: neuro
 pubDate: 2026-11-24
 image: parkinsonsDisease
 sources:

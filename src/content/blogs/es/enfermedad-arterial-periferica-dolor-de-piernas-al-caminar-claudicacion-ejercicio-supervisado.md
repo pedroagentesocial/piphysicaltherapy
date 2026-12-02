@@ -3,6 +3,7 @@ title: 'Dolor de piernas al caminar que se quita al descansar: enfermedad arteri
 seoTitle: 'Enfermedad arterial periférica: el ejercicio que funciona'
 description: 'El dolor en la pantorrilla o el muslo que aparece al caminar y se quita al descansar puede ser una señal de enfermedad arterial periférica. Qué encontraron los estudios sobre el ejercicio de caminata supervisado, los programas en casa y los stents para la claudicación intermitente.'
 translationKey: peripheral-artery-disease-claudication
+category: general
 pubDate: 2026-12-01
 image: peripheralArteryDisease
 sources:

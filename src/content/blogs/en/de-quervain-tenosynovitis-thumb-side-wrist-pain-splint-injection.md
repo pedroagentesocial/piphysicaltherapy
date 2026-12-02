@@ -3,6 +3,7 @@ title: 'De Quervain''s tenosynovitis: thumb-side wrist pain, splints, injections
 seoTitle: 'De Quervain''s tenosynovitis: wrist pain, splint or injection'
 description: 'De Quervain''s causes pain on the thumb side of the wrist, often in new parents and people who grip and twist. Who gets it, what studies found for splints and injections and what physical therapy adds.'
 translationKey: de-quervain
+category: shoulder-hand
 pubDate: 2026-11-26
 image: deQuervain
 sources:

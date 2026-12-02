@@ -3,6 +3,7 @@ title: 'Physical therapy after a stroke: how walking, balance and arm movement r
 seoTitle: 'Stroke rehabilitation and physical therapy: what works'
 description: 'Physical therapy helps people regain independence, walking and arm function after a stroke. What studies found about how soon to start, how much practice it takes, treadmill training, constraint-induced therapy and exercise.'
 translationKey: stroke-rehabilitation
+category: neuro
 pubDate: 2026-12-01
 image: strokeRehabilitation
 sources:

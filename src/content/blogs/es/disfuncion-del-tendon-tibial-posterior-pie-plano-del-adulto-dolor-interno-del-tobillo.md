@@ -3,6 +3,7 @@ title: 'Dolor en la cara interna del tobillo y un arco que se aplana: la disfunc
 seoTitle: 'Tendón tibial posterior y pie plano: qué tratamiento funciona'
 description: 'El dolor en la cara interna del tobillo y un arco que se hunde poco a poco pueden ser disfunción del tendón tibial posterior. Cómo se detecta, qué encontraron los estudios de plantillas, férulas y ejercicio y cuándo se habla de cirugía.'
 translationKey: posterior-tibial-tendon
+category: foot-ankle
 pubDate: 2026-11-24
 image: posteriorTibialTendon
 sources:

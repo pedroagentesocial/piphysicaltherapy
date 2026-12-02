@@ -2,6 +2,7 @@
 title: 'Artrosis de cadera: lo que el ejercicio puede hacer, lo que no y cuándo considerar un reemplazo de cadera'
 description: 'Todas las guías importantes ponen el ejercicio primero en la artrosis de cadera, pero el beneficio es modesto y la cirugía es mejor en los casos graves. Lo que dice la investigación sobre el ejercicio, el peso, los medicamentos, las inyecciones y el reemplazo de cadera.'
 translationKey: hip-osteoarthritis
+category: hip
 pubDate: 2026-11-12
 image: hipOsteoarthritis
 sources:
