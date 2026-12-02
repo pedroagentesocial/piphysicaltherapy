@@ -2,6 +2,7 @@
 title: 'Dislocated kneecap: recovery, the chance it slips out again and when surgery is considered'
 description: 'A kneecap dislocation is most common in teenagers. How recovery goes, who is most likely to dislocate again, what physical therapy does and what trials found about surgery after a first dislocation.'
 translationKey: patellar-dislocation
+category: knee
 pubDate: 2026-11-20
 image: patellarDislocation
 sources:

@@ -2,6 +2,7 @@
 title: 'ACL injury: what rehabilitation looks like and when it is safe to return to sport'
 description: 'Whether you have surgery or not, rehab is the core of ACL recovery. What trials show about surgery vs. rehab first, return-to-sport timing and testing, and preventing the next injury.'
 translationKey: acl-return-to-sport
+category: knee
 pubDate: 2026-10-30
 image: aclReturnToSport
 sources:

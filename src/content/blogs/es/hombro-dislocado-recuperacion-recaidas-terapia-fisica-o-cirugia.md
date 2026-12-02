@@ -2,6 +2,7 @@
 title: 'Hombro dislocado: la recuperación, el riesgo de que vuelva a salirse y cuándo conviene operar'
 description: 'Después de una primera luxación de hombro: cuánto tarda la recuperación, quién tiene más riesgo de que se vuelva a salir, qué puede y qué no puede hacer el cabestrillo y qué encontraron los ensayos sobre terapia física y cirugía.'
 translationKey: shoulder-dislocation
+category: shoulder-hand
 pubDate: 2026-11-18
 image: shoulderDislocation
 sources:

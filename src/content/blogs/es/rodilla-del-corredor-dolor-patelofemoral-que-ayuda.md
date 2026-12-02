@@ -2,6 +2,7 @@
 title: 'Rodilla del corredor: por qué duele la parte delantera de la rodilla y qué ayuda de verdad'
 description: 'La rodilla del corredor es común y no solo afecta a quienes corren. Lo que dice la investigación sobre el ejercicio, los cambios en el entrenamiento, las plantillas, las cintas, las rodilleras y la cirugía, y cuánto puede tardar la recuperación.'
 translationKey: runners-knee
+category: knee
 pubDate: 2026-11-06
 image: runnersKnee
 sources:

@@ -3,6 +3,7 @@ title: 'Pain inside the ankle and a flattening arch: posterior tibial tendon dys
 seoTitle: 'Posterior tibial tendon dysfunction: what treatment works'
 description: 'Pain along the inside of the ankle and an arch that slowly collapses can be posterior tibial tendon dysfunction. How it is spotted, what trials of orthoses, braces and exercise found and when surgery comes up.'
 translationKey: posterior-tibial-tendon
+category: foot-ankle
 pubDate: 2026-11-24
 image: posteriorTibialTendon
 sources:

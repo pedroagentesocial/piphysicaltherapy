@@ -2,6 +2,7 @@
 title: 'Broken ankle: how long recovery takes, cast or boot, surgery, and getting back on your feet'
 description: 'A broken ankle usually takes 6 to 12 weeks to heal and months to recover fully. What recent trials found about shorter casting, removable boots, surgery, early walking and rehab exercise.'
 translationKey: ankle-fracture
+category: foot-ankle
 pubDate: 2026-11-18
 image: ankleFracture
 sources:

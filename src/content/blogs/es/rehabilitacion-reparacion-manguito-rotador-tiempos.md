@@ -2,6 +2,7 @@
 title: 'Rehabilitación tras la reparación del manguito rotador: los tiempos, el cabestrillo y lo que influye en la cicatrización'
 description: 'Recuperarse de una cirugía del manguito rotador toma meses, no semanas. Qué esperar en cada etapa, qué dice la investigación sobre moverse pronto o quedarse más tiempo en el cabestrillo, qué tan seguido se vuelve a romper la reparación y cuándo llamar a su cirujano.'
 translationKey: rotator-cuff-repair-rehab
+category: shoulder-hand
 pubDate: 2026-11-12
 image: rotatorCuffRepairRehab
 sources:

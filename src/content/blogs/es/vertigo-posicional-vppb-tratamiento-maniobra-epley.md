@@ -2,6 +2,7 @@
 title: 'Vértigo posicional (VPPB): por qué todo da vueltas al girarse en la cama y cómo se trata'
 description: 'El vértigo posicional paroxístico benigno es el mareo giratorio típico que aparece al acostarse o girarse en la cama. Qué lo causa, cómo lo trata una maniobra de reposicionamiento, qué tan seguido regresa y cuándo el mareo es una emergencia.'
 translationKey: bppv
+category: neuro
 pubDate: 2026-11-09
 image: bppv
 sources:

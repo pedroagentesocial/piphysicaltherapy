@@ -2,6 +2,7 @@
 title: 'Plantar fasciitis and heel pain: what works, what doesn’t, and how long it takes'
 description: 'That sharp pain with your first steps in the morning is usually plantar fasciitis. What the 2023 guideline recommends, what the trials say about insoles and injections, and when to get checked.'
 translationKey: plantar-fasciitis
+category: foot-ankle
 pubDate: 2026-11-04
 image: plantarFasciitis
 sources:

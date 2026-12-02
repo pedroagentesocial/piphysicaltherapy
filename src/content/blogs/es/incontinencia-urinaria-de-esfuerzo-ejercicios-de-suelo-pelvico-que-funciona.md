@@ -3,6 +3,7 @@ title: 'Se le escapa la orina al toser, reír o saltar: lo que el entrenamiento 
 seoTitle: 'Incontinencia de esfuerzo: lo que logra el suelo pélvico'
 description: 'Que se escape la orina al toser o estornudar es común, pero no es algo con lo que tenga que vivir. Qué muestran los ensayos sobre el entrenamiento del suelo pélvico, el entrenamiento de la vejiga y bajar de peso, y cómo funciona un programa.'
 translationKey: urinary-incontinence
+category: women
 pubDate: 2026-11-24
 image: clinic
 sources:

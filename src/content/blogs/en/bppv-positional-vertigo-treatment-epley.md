@@ -2,6 +2,7 @@
 title: 'Positional vertigo (BPPV): why the room spins when you roll over, and how it is treated'
 description: 'Benign paroxysmal positional vertigo is the classic spinning that comes with lying down or rolling over in bed. What causes it, how a repositioning maneuver treats it, how often it comes back and when dizziness is an emergency.'
 translationKey: bppv
+category: neuro
 pubDate: 2026-11-09
 image: bppv
 sources:

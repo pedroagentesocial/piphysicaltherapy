@@ -3,6 +3,7 @@ title: 'Fibromialgia: por qué el ejercicio es el tratamiento con más respaldo 
 seoTitle: 'Fibromialgia y ejercicio: qué ayuda y cómo empezar'
 description: 'La fibromialgia causa dolor en todo el cuerpo, cansancio y mal sueño. Por qué las guías ponen primero el ejercicio, qué encontraron los ensayos de ejercicio aeróbico, de fuerza y de taichí, y cómo empezar sin excederse.'
 translationKey: fibromyalgia
+category: general
 pubDate: 2026-11-23
 image: team
 sources:

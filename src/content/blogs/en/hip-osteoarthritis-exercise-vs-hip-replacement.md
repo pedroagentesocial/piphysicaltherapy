@@ -2,6 +2,7 @@
 title: 'Hip osteoarthritis: what exercise can do, what it cannot, and when to consider a hip replacement'
 description: 'Every major guideline puts exercise first for hip osteoarthritis, but the benefit is modest and surgery is better for severe cases. What the research says about exercise, weight, medicines, injections and hip replacement.'
 translationKey: hip-osteoarthritis
+category: hip
 pubDate: 2026-11-12
 image: hipOsteoarthritis
 sources:

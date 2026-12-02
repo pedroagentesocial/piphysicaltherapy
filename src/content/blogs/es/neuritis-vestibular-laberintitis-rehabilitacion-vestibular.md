@@ -2,6 +2,7 @@
 title: 'Neuritis vestibular y laberintitis: por qué el mareo persiste y cómo ayuda la rehabilitación vestibular'
 description: 'Un vértigo repentino e intenso que dura días suele ser un problema del nervio del oído interno, pero también puede ser un derrame cerebral. Qué son la neuritis vestibular y la laberintitis, cuánto tarda la recuperación, qué pueden hacer la rehabilitación vestibular y los medicamentos, y cuándo llamar al 911.'
 translationKey: vestibular-neuritis
+category: neuro
 pubDate: 2026-11-14
 image: vestibularNeuritis
 sources:

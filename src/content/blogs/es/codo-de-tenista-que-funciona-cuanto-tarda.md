@@ -2,6 +2,7 @@
 title: 'Codo de tenista: qué funciona, qué no y cuánto tarda'
 description: 'La mayoría de los casos de codo de tenista mejoran en un año, pero el tratamiento que elija puede cambiar el camino. Lo que muestran los estudios sobre ejercicio, terapia física, inyecciones de esteroides y PRP, coderas y cirugía.'
 translationKey: tennis-elbow
+category: shoulder-hand
 pubDate: 2026-11-05
 image: tennisElbow
 sources:

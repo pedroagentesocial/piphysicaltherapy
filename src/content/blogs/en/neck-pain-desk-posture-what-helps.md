@@ -2,6 +2,7 @@
 title: 'Neck pain from desk work and screens: what actually helps (and what posture has to do with it)'
 description: 'Neck pain is common, but research on "bad posture" may surprise you. What the evidence says about strengthening, short daily exercise, hands-on care and warning signs.'
 translationKey: neck-pain-desk
+category: back-neck
 pubDate: 2026-11-03
 image: neckPainDesk
 sources:

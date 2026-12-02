@@ -1,6 +1,7 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { blogImages, images, type PostImageKey } from './data/images';
+import { categoryIds } from './lib/blogCategories';
 
 /**
  * Blog articles: one Markdown file per locale under src/content/blogs/{en,es}/.
@@ -18,6 +19,8 @@ const blogs = defineCollection({
     /** Meta description and card summary. Aim for 140–160 characters. */
     description: z.string(),
     translationKey: z.string(),
+    /** Listing filter category, same key in every locale (labels in src/lib/blogCategories.ts). Required. */
+    category: z.enum(categoryIds),
     pubDate: z.coerce.date(),
     /** Set whenever the facts are rechecked or the content changes. */
     updatedDate: z.coerce.date().optional(),

@@ -3,6 +3,7 @@ title: 'Ankylosing spondylitis: the back pain that gets better with movement, an
 seoTitle: 'Ankylosing spondylitis: how exercise and physical therapy help'
 description: 'Ankylosing spondylitis causes back pain and stiffness that ease with movement. How to recognize it, why guidelines strongly recommend physical therapy and what exercise trials found.'
 translationKey: ankylosing-spondylitis
+category: back-neck
 pubDate: 2026-11-23
 image: ankylosingSpondylitis
 sources:

@@ -2,6 +2,7 @@
 title: 'Jaw pain and TMJ disorders: what helps, what to avoid and whether whiplash plays a part'
 description: 'Temporomandibular disorders (TMD) cause pain in the jaw joint and chewing muscles. Most improve on their own. What guidelines recommend, which treatments to avoid, what research says about whiplash and the jaw, and warning signs.'
 translationKey: tmd-jaw-pain
+category: back-neck
 pubDate: 2026-11-16
 image: tmdJawPain
 sources:

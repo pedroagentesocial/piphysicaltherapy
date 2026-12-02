@@ -2,6 +2,7 @@
 title: 'Dolor de cuello por trabajo de escritorio y pantallas: qué ayuda de verdad (y qué tiene que ver la postura)'
 description: 'El dolor de cuello es común, pero lo que dice la investigación sobre la "mala postura" puede sorprenderle. Lo que muestra la evidencia sobre fortalecimiento, ejercicio breve diario, terapia manual y señales de alarma.'
 translationKey: neck-pain-desk
+category: back-neck
 pubDate: 2026-11-03
 image: neckPainDesk
 sources:

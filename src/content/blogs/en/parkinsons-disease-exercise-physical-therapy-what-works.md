@@ -3,6 +3,7 @@ title: "Parkinson's disease and exercise: what the trials show, which types help
 seoTitle: "Parkinson's and exercise: what works and how to start"
 description: "Exercise is one of the most useful things you can do for Parkinson's disease. What trials of treadmill training, cycling, tai chi, dance and balance work found, how much to aim for and how to start safely."
 translationKey: parkinsons-disease
+category: neuro
 pubDate: 2026-11-24
 image: parkinsonsDisease
 sources:

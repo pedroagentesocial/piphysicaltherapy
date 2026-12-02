@@ -2,6 +2,7 @@
 title: 'Vestibular neuritis and labyrinthitis: why the dizziness lingers and how vestibular rehab helps'
 description: 'Sudden, severe vertigo that lasts for days is often an inner ear nerve problem, but it can also be a stroke. What vestibular neuritis and labyrinthitis are, how long recovery takes, what vestibular rehab and medicines can do, and when to call 911.'
 translationKey: vestibular-neuritis
+category: neuro
 pubDate: 2026-11-14
 image: vestibularNeuritis
 sources:

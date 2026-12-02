@@ -2,6 +2,7 @@
 title: 'Rehab after a total knee replacement: what to expect and why physical therapy matters'
 description: 'Knee replacements are common and usually successful, but recovery depends on rehab. What the 2026 physical therapy guideline recommends, a typical timeline and the warning signs to know.'
 translationKey: knee-replacement-rehab
+category: knee
 pubDate: 2026-11-03
 image: kneeReplacementRehab
 sources:

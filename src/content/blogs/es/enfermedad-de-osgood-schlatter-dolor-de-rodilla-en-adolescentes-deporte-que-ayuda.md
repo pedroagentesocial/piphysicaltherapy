@@ -3,6 +3,7 @@ title: 'Enfermedad de Osgood-Schlatter: por qué a su hijo le duele la rodilla d
 seoTitle: 'Osgood-Schlatter en adolescentes: causas y tratamiento'
 description: 'La enfermedad de Osgood-Schlatter causa dolor y un bulto debajo de la rótula en adolescentes activos. Quién la tiene, cuánto dura y por qué la investigación apunta a manejar la carga y fortalecer, no solo a descansar.'
 translationKey: osgood-schlatter
+category: knee
 pubDate: 2026-11-27
 image: osgoodSchlatter
 sources:

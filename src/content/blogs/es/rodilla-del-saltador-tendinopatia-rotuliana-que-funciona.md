@@ -2,6 +2,7 @@
 title: 'Rodilla del saltador: por qué duele el tendón debajo de la rótula y cómo cargarlo para que sane'
 description: 'La tendinopatía rotuliana es común en los deportes de salto y puede durar meses. Lo que dice la investigación sobre los programas de fortalecimiento, seguir jugando con dolor, las inyecciones, las ondas de choque y la cirugía, y las señales de un desgarro del tendón.'
 translationKey: jumpers-knee
+category: knee
 pubDate: 2026-11-10
 image: jumpersKnee
 sources:

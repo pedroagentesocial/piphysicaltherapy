@@ -3,6 +3,7 @@ title: 'Leg pain when you walk that eases with rest: peripheral artery disease a
 seoTitle: 'Claudication and peripheral artery disease: exercise that works'
 description: 'Calf or thigh pain that comes on with walking and goes away with rest can be a sign of peripheral artery disease. What studies found about supervised walking exercise, home programs and stents for intermittent claudication.'
 translationKey: peripheral-artery-disease-claudication
+category: general
 pubDate: 2026-12-01
 image: peripheralArteryDisease
 sources:

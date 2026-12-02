@@ -2,6 +2,7 @@
 title: 'Esguince de tobillo: cómo recuperarse bien y evitar que se repita'
 description: 'Los esguinces de tobillo son comunes, y en un estudio cerca de 4 de cada 10 personas terminaron con inestabilidad persistente. Cuándo necesita una radiografía, qué tratamiento funciona y cómo el equilibrio previene nuevos esguinces.'
 translationKey: ankle-sprain
+category: foot-ankle
 pubDate: 2026-10-30
 image: ankleSprain
 sources:

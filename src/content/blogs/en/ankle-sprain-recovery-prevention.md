@@ -2,6 +2,7 @@
 title: 'Ankle sprains: how to recover well and keep it from happening again'
 description: 'A sprained ankle is common, and in one study about 4 in 10 people ended up with ongoing instability. When you need an X-ray, what treatment works, and how balance training prevents repeat sprains.'
 translationKey: ankle-sprain
+category: foot-ankle
 pubDate: 2026-10-30
 image: ankleSprain
 sources:

@@ -2,6 +2,7 @@
 title: 'Low back pain: why starting physical therapy early matters (and why you usually don’t need an MRI first)'
 description: 'Most back pain improves with the right movement-based care. What US data and clinical guidelines say about early physical therapy, imaging and red flags.'
 translationKey: low-back-pain-early-pt
+category: back-neck
 pubDate: 2026-10-29
 image: lowBackPainEarlyPt
 sources:

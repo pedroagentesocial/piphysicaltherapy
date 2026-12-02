@@ -3,6 +3,7 @@ title: 'Dolor de espalda baja en deportistas jóvenes: la espondilólisis, la fr
 seoTitle: 'Espondilólisis en deportistas jóvenes: reposo, corsé y deporte'
 description: 'En los deportistas adolescentes con dolor de espalda baja, una fractura por estrés en la columna llamada espondilólisis es una causa común. Qué encontraron los estudios sobre cuántas veces sana, si el corsé ayuda, cuándo empezar terapia física y cuántos deportistas vuelven a su deporte.'
 translationKey: spondylolysis-young-athletes
+category: back-neck
 pubDate: 2026-12-02
 image: spondylolysisYoungAthletes
 sources:

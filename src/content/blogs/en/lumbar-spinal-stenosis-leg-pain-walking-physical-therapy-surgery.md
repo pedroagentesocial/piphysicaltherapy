@@ -2,6 +2,7 @@
 title: 'Lumbar spinal stenosis: leg pain when you walk, and what physical therapy and surgery can do'
 description: 'Lumbar spinal stenosis causes leg pain and heaviness when walking that eases when you sit. What trials found comparing physical therapy, surgery and injections, how it tends to change over time and the warning signs.'
 translationKey: lumbar-spinal-stenosis
+category: back-neck
 pubDate: 2026-11-18
 image: lumbarSpinalStenosis
 sources:

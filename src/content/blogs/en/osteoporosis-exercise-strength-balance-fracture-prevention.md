@@ -3,6 +3,7 @@ title: 'Osteoporosis and exercise: what helps your bones, what lowers fracture r
 seoTitle: 'Osteoporosis and exercise: stronger bones, fewer fractures'
 description: 'Exercise will not cure osteoporosis, but the right kind can protect bone, improve balance and cut the risk of breaking one. What the research shows and how to train safely.'
 translationKey: osteoporosis-exercise
+category: general
 pubDate: 2026-11-23
 image: osteoporosisExercise
 sources:

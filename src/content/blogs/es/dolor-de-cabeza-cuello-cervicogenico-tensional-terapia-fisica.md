@@ -2,6 +2,7 @@
 title: 'Dolores de cabeza que empiezan en el cuello: lo que la terapia física puede y no puede hacer'
 description: 'Los dolores de cabeza tensionales y los que vienen del cuello (cervicogénicos) son comunes, y algunos responden a la terapia física. Lo que dice la investigación sobre la terapia manual, el ejercicio y la punción seca, cómo los analgésicos pueden empeorar el problema y cuándo un dolor de cabeza es una emergencia.'
 translationKey: neck-headache
+category: back-neck
 pubDate: 2026-11-10
 image: neckHeadache
 sources:

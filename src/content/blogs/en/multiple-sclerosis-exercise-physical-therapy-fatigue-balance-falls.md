@@ -3,6 +3,7 @@ title: 'Multiple sclerosis and exercise: is it safe, and what can physical thera
 seoTitle: 'Multiple sclerosis exercise and physical therapy: what works'
 description: 'Exercise is safe for most people with multiple sclerosis and can ease fatigue, build strength and improve balance. What studies found about relapses, falls, walking and how much exercise to aim for.'
 translationKey: multiple-sclerosis-exercise
+category: neuro
 pubDate: 2026-11-30
 image: multipleSclerosis
 sources:

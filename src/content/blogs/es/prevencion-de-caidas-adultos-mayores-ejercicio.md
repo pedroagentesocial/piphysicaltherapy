@@ -2,6 +2,7 @@
 title: 'Caídas en adultos mayores: cómo el ejercicio y la terapia física ayudan a prevenirlas'
 description: 'Cerca de 1 de cada 4 adultos de 65 años o más se cae cada año, pero las caídas se pueden prevenir. Lo que muestran los datos de los CDC y de Utah, y qué ejercicios funcionan según la investigación.'
 translationKey: fall-prevention
+category: general
 pubDate: 2026-10-30
 image: fallPrevention
 sources:

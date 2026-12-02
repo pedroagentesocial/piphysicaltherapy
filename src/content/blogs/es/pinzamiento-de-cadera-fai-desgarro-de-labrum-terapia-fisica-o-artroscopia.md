@@ -2,6 +2,7 @@
 title: 'Pinzamiento de cadera (FAI) y desgarro del labrum: ¿terapia física o artroscopia?'
 description: 'El pinzamiento de cadera y los desgarros del labrum causan dolor en la ingle en adultos jóvenes activos. Por qué las imágenes pueden confundir, qué encontraron los ensayos al comparar terapia física con artroscopia y cómo decidir.'
 translationKey: hip-impingement-fai
+category: hip
 pubDate: 2026-11-18
 image: hipImpingementFai
 sources:

@@ -2,6 +2,7 @@
 title: 'Lesión del ligamento cruzado anterior (LCA): cómo es la rehabilitación y cuándo es seguro volver al deporte'
 description: 'Con o sin cirugía, la rehabilitación es la base de la recuperación del LCA. Lo que muestran los estudios sobre cirugía o rehabilitación primero, cuándo volver al deporte y cómo prevenir la siguiente lesión.'
 translationKey: acl-return-to-sport
+category: knee
 pubDate: 2026-10-30
 image: aclReturnToSport
 sources:

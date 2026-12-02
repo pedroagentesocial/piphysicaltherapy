@@ -2,6 +2,7 @@
 title: 'Dolor en el tendón de Aquiles: por qué persiste, qué funciona y qué evitar'
 description: 'La tendinopatía de Aquiles suele tardar meses en calmarse, y el reposo por sí solo rara vez la resuelve. Lo que dice la investigación sobre el ejercicio, las taloneras, las inyecciones, las ondas de choque y la cirugía, y las señales de alerta de una ruptura.'
 translationKey: achilles-tendinopathy
+category: foot-ankle
 pubDate: 2026-11-06
 image: achillesTendinopathy
 sources:

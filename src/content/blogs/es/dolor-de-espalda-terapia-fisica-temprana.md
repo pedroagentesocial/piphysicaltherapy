@@ -2,6 +2,7 @@
 title: 'Dolor de espalda baja: por qué conviene empezar la terapia física pronto (y por qué casi nunca necesita una resonancia primero)'
 description: 'La mayoría del dolor de espalda mejora con atención basada en movimiento. Lo que dicen los datos de EE. UU. y las guías clínicas sobre terapia temprana, imágenes y señales de alarma.'
 translationKey: low-back-pain-early-pt
+category: back-neck
 pubDate: 2026-10-29
 image: lowBackPainEarlyPt
 sources:

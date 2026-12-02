@@ -2,6 +2,7 @@
 title: 'Achilles tendon pain: why it lingers, what works and what to avoid'
 description: 'Achilles tendinopathy usually takes months to settle, and rest alone rarely fixes it. What the research says about exercise, heel lifts, injections, shockwave and surgery, and the warning signs of a rupture.'
 translationKey: achilles-tendinopathy
+category: foot-ankle
 pubDate: 2026-11-06
 image: achillesTendinopathy
 sources:

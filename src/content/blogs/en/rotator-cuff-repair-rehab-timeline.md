@@ -2,6 +2,7 @@
 title: 'Rehab after rotator cuff repair: the timeline, the sling and what affects healing'
 description: 'Recovering from rotator cuff surgery takes months, not weeks. What to expect at each stage, what the research says about moving early versus staying in the sling, how often repairs re-tear and when to call your surgeon.'
 translationKey: rotator-cuff-repair-rehab
+category: shoulder-hand
 pubDate: 2026-11-12
 image: rotatorCuffRepairRehab
 sources:

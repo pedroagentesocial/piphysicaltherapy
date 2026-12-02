@@ -2,6 +2,7 @@
 title: 'Whiplash after a car accident: what recovery looks like and how Utah PIP helps'
 description: 'How whiplash is graded, what recovery usually looks like, what physical therapy guidelines recommend, and how Utah’s no-fault PIP coverage pays for care.'
 translationKey: whiplash-utah
+category: back-neck
 pubDate: 2026-10-29
 image: whiplashUtah
 sources:

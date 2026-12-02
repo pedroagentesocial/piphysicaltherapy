@@ -3,6 +3,7 @@ title: 'Fibromyalgia: why exercise is the best-supported treatment and how to st
 seoTitle: 'Fibromyalgia and exercise: what helps and how to start'
 description: 'Fibromyalgia causes widespread pain, fatigue and poor sleep. Why guidelines put exercise first, what aerobic, strength and tai chi trials found, and how to start without overdoing it.'
 translationKey: fibromyalgia
+category: general
 pubDate: 2026-11-23
 image: team
 sources:

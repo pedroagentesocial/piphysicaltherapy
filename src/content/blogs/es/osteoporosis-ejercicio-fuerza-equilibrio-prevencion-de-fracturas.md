@@ -3,6 +3,7 @@ title: 'Osteoporosis y ejercicio: qué ayuda a sus huesos, qué baja el riesgo d
 seoTitle: 'Osteoporosis y ejercicio: huesos más fuertes, menos fracturas'
 description: 'El ejercicio no cura la osteoporosis, pero el tipo correcto puede proteger el hueso, mejorar el equilibrio y bajar el riesgo de fracturas. Qué muestra la investigación y cómo entrenar con seguridad.'
 translationKey: osteoporosis-exercise
+category: general
 pubDate: 2026-11-23
 image: osteoporosisExercise
 sources:

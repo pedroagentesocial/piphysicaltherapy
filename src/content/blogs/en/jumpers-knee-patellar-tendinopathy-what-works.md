@@ -2,6 +2,7 @@
 title: 'Jumper’s knee: why the tendon below your kneecap hurts and how to load it back to health'
 description: 'Patellar tendinopathy is common in jumping sports and can linger for months. What the research says about strengthening programs, playing through it, injections, shockwave and surgery, and the signs of a tendon tear.'
 translationKey: jumpers-knee
+category: knee
 pubDate: 2026-11-10
 image: jumpersKnee
 sources:

@@ -2,6 +2,7 @@
 title: 'Rotura del tendón de Aquiles: cirugía o bota, cuánto tarda la recuperación y cómo es la rehabilitación'
 description: 'Un tendón de Aquiles roto puede sanar con o sin cirugía. Qué encontraron los grandes ensayos sobre nuevas roturas, complicaciones, yeso o bota, regreso al deporte y la debilidad de la pantorrilla que puede quedar.'
 translationKey: achilles-rupture
+category: foot-ankle
 pubDate: 2026-11-20
 image: achillesRupture
 sources:

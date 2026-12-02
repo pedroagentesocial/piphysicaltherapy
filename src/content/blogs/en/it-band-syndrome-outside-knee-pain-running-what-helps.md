@@ -3,6 +3,7 @@ title: 'IT band syndrome: why the outside of your knee hurts when you run and wh
 seoTitle: 'IT band syndrome in runners: causes, rehab and recovery'
 description: 'IT band syndrome is the most common cause of pain on the outside of the knee in runners. What causes it, why stretching the band is not the answer and what the research says about hip strengthening.'
 translationKey: it-band-syndrome
+category: knee
 pubDate: 2026-11-26
 image: itBandSyndrome
 sources:

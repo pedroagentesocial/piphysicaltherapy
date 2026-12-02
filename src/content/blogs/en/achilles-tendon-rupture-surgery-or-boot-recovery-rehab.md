@@ -2,6 +2,7 @@
 title: 'Achilles tendon rupture: surgery or a boot, how long recovery takes and what rehab involves'
 description: 'A torn Achilles can heal with or without surgery. What the large trials found about re-rupture, complications, casts and boots, return to sport and the calf weakness that can linger.'
 translationKey: achilles-rupture
+category: foot-ankle
 pubDate: 2026-11-20
 image: achillesRupture
 sources:

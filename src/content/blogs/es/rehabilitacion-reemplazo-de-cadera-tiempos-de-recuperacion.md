@@ -2,6 +2,7 @@
 title: 'Rehabilitación tras el reemplazo de cadera: los tiempos de recuperación, las precauciones y las señales de alerta'
 description: 'La mayoría de las personas camina el mismo día o al día siguiente de la cirugía de reemplazo de cadera. Qué esperar en las semanas y meses siguientes, qué dice la investigación sobre las precauciones de cadera y la terapia en casa frente a la supervisada, y cuándo llamar a su cirujano.'
 translationKey: hip-replacement-rehab
+category: hip
 pubDate: 2026-11-14
 image: hipReplacementRehab
 sources:

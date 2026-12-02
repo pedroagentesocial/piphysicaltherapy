@@ -3,6 +3,7 @@ title: 'Dolor de ingle en deportistas: el dolor de los aductores, el programa de
 seoTitle: 'Dolor de ingle en deportistas: tratamiento y prevención'
 description: 'El dolor de ingle es común en el fútbol y otros deportes con patadas, sprints y cambios de dirección. Cómo se clasifica, qué encontraron los ensayos sobre el entrenamiento activo y cómo un solo ejercicio de aductores redujo los problemas de ingle un 41%.'
 translationKey: groin-pain-athletes
+category: hip
 pubDate: 2026-11-25
 image: groinPainAthletes
 sources:

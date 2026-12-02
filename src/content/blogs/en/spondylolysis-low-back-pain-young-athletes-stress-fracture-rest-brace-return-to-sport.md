@@ -3,6 +3,7 @@ title: 'Low back pain in young athletes: spondylolysis, the stress fracture to r
 seoTitle: 'Spondylolysis in young athletes: rest, brace and return to sport'
 description: 'In teenage athletes with low back pain, a stress fracture in the spine called spondylolysis is a common cause. What studies found about how often it heals, whether a brace helps, when to start physical therapy and how many athletes return to sport.'
 translationKey: spondylolysis-young-athletes
+category: back-neck
 pubDate: 2026-12-02
 image: spondylolysisYoungAthletes
 sources:

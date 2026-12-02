@@ -3,6 +3,7 @@ title: 'Diastasis recti after pregnancy: how common the ab separation is, what e
 seoTitle: 'Diastasis recti after pregnancy: what exercise can and cannot do'
 description: 'A gap between the ab muscles after pregnancy is very common and often shrinks on its own. What studies found about how often it lasts, whether crunches are really off limits and when surgery is considered.'
 translationKey: diastasis-recti
+category: women
 pubDate: 2026-11-25
 image: diastasisRecti
 sources:

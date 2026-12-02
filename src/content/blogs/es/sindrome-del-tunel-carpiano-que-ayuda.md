@@ -2,6 +2,7 @@
 title: 'Síndrome del túnel carpiano: qué causa el hormigueo, qué ayuda y cuándo tiene sentido la cirugía'
 description: 'El síndrome del túnel carpiano causa entumecimiento y hormigueo en la mano, a menudo de noche. Lo que dice la investigación sobre el trabajo, el uso del teclado, las férulas, las inyecciones, la terapia de mano y la cirugía, y las señales de que no conviene esperar.'
 translationKey: carpal-tunnel
+category: shoulder-hand
 pubDate: 2026-11-12
 image: carpalTunnel
 sources:

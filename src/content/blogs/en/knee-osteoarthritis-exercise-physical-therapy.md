@@ -2,6 +2,7 @@
 title: 'Knee osteoarthritis: what the evidence says about exercise and physical therapy'
 description: 'Exercise is a first-line, strongly recommended treatment for knee osteoarthritis. What the guidelines and major trials show, including physical therapy vs. steroid injections.'
 translationKey: knee-osteoarthritis
+category: knee
 pubDate: 2026-10-29
 image: kneeOsteoarthritis
 sources:

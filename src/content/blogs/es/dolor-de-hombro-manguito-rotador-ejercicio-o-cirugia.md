@@ -2,6 +2,7 @@
 title: 'Dolor de hombro y manguito rotador: lo que dice la evidencia sobre ejercicio o cirugía'
 description: 'Los problemas del manguito rotador causan la mayoría del dolor de hombro. Lo que dicen los estudios con cirugía placebo, las guías y los estudios a largo plazo sobre ejercicio, cirugía y cuándo revisarse.'
 translationKey: shoulder-rotator-cuff
+category: shoulder-hand
 pubDate: 2026-10-30
 image: shoulderRotatorCuff
 sources:
