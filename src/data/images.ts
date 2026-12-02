@@ -449,6 +449,13 @@ export const blogImages = {
       es: 'Un hombre mayor caminando por un sendero junto a un lago, bajo un árbol.',
     },
   },
+  proximalHumerusFracture: {
+    src: '/images/blog/proximal-humerus-fracture.jpg',
+    alt: {
+      en: 'An X-ray of the shoulder and upper arm bone.',
+      es: 'Una radiografía del hombro y del hueso del brazo.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
