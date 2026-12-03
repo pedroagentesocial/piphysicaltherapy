@@ -463,6 +463,13 @@ export const blogImages = {
       es: 'Una joven gimnasta haciendo una parada de manos en la viga de equilibrio durante una competencia.',
     },
   },
+  pelvicOrganProlapse: {
+    src: '/images/blog/pelvic-organ-prolapse.jpg',
+    alt: {
+      en: 'A woman doing a bridge exercise on a mat to strengthen her hips and pelvic floor.',
+      es: 'Una mujer haciendo un ejercicio de puente sobre un tapete para fortalecer la cadera y el piso pélvico.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
