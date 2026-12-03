@@ -470,6 +470,13 @@ export const blogImages = {
       es: 'Una mujer haciendo un ejercicio de puente sobre un tapete para fortalecer la cadera y el piso pélvico.',
     },
   },
+  seversDisease: {
+    src: '/images/blog/severs-disease.jpg',
+    alt: {
+      en: 'A boy in sneakers running across a grassy park with other children.',
+      es: 'Un niño con tenis corriendo por un parque con pasto junto a otros niños.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
