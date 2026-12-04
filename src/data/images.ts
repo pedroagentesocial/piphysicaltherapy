@@ -477,6 +477,13 @@ export const blogImages = {
       es: 'Un niño con tenis corriendo por un parque con pasto junto a otros niños.',
     },
   },
+  malletFinger: {
+    src: '/images/blog/mallet-finger.jpg',
+    alt: {
+      en: 'A close-up of a person wrapping a fabric bandage around an injured finger.',
+      es: 'Primer plano de una persona poniéndose una venda de tela alrededor de un dedo lastimado.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
