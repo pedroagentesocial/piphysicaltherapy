@@ -484,6 +484,13 @@ export const blogImages = {
       es: 'Primer plano de una persona poniéndose una venda de tela alrededor de un dedo lastimado.',
     },
   },
+  mclKneeSprain: {
+    src: '/images/blog/mcl-knee-sprain.jpg',
+    alt: {
+      en: 'A young woman sitting on a stone pavement holding her knee with both hands.',
+      es: 'Una joven sentada en un piso de piedra sujetándose la rodilla con las dos manos.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
