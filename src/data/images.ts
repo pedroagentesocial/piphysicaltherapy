@@ -498,6 +498,13 @@ export const blogImages = {
       es: 'Un letrero negro de baño con las figuras de un hombre y una mujer junto a la palabra "Toilet" en una pared blanca.',
     },
   },
+  snappingHip: {
+    src: '/images/blog/snapping-hip.jpg',
+    alt: {
+      en: 'A barefoot dancer under a spotlight, bending deeply at the hips and knees with one arm reaching up.',
+      es: 'Una bailarina descalza bajo un reflector, con la cadera y las rodillas muy dobladas y un brazo hacia arriba.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
