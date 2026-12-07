@@ -491,6 +491,13 @@ export const blogImages = {
       es: 'Una joven sentada en un piso de piedra sujetándose la rodilla con las dos manos.',
     },
   },
+  overactiveBladder: {
+    src: '/images/blog/overactive-bladder.jpg',
+    alt: {
+      en: 'A black restroom sign with simple figures of a man and a woman next to the word "Toilet" on a white wall.',
+      es: 'Un letrero negro de baño con las figuras de un hombre y una mujer junto a la palabra "Toilet" en una pared blanca.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
