@@ -505,6 +505,13 @@ export const blogImages = {
       es: 'Una bailarina descalza bajo un reflector, con la cadera y las rodillas muy dobladas y un brazo hacia arriba.',
     },
   },
+  triggerFinger: {
+    src: '/images/blog/trigger-finger.jpg',
+    alt: {
+      en: 'A right hand resting open, fingers slightly spread, on top of a black book against a dark background.',
+      es: 'La mano derecha de una persona apoyada abierta, con los dedos un poco separados, sobre un libro negro y un fondo oscuro.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
