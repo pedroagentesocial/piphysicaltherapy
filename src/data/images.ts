@@ -55,6 +55,13 @@ export const images = {
       es: 'Un terapeuta y un paciente revisando juntos un plan de recuperación.',
     },
   },
+  bunion: {
+    src: '/images/blog/bunion.jpg',
+    alt: {
+      en: 'Close-up of the soles of two bare feet with the toes pointing up, against a dark blurred background.',
+      es: 'Primer plano de las plantas de dos pies descalzos con los dedos hacia arriba, sobre un fondo oscuro y borroso.',
+    },
+  },
 } as const satisfies Record<string, SiteImage>;
 
 export type ImageKey = keyof typeof images;
