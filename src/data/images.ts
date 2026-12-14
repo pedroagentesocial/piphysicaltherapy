@@ -533,6 +533,13 @@ export const blogImages = {
       es: 'Primer plano de un pie descalzo sobre un tapete, con el dedo gordo bien enfocado.',
     },
   },
+  tailbonePain: {
+    src: '/images/blog/tailbone-pain.jpg',
+    alt: {
+      en: 'An old anatomy textbook drawing of the sacrum, with the small coccyx, or tailbone, drawn below it and the muscle attachments labeled.',
+      es: 'Un dibujo antiguo de un libro de anatomía del sacro, con el pequeño coxis dibujado debajo y las inserciones de los músculos señaladas.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
