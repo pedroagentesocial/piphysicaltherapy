@@ -554,6 +554,13 @@ export const blogImages = {
       es: 'Una mano apoyando la punta del pulgar sobre una superficie blanca, con la articulación del pulgar doblada muy hacia atrás.',
     },
   },
+  peripheralNeuropathy: {
+    src: '/images/blog/peripheral-neuropathy.jpg',
+    alt: {
+      en: 'Two bare feet standing on moss and pine needles, seen from above, with rolled-up jeans.',
+      es: 'Dos pies descalzos parados sobre musgo y hojas de pino, vistos desde arriba, con los jeans doblados.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
