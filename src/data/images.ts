@@ -526,6 +526,13 @@ export const blogImages = {
       es: 'Un golfista con camisa verde azulada terminando un golpe de salida, con los dos codos doblados y el palo sobre el hombro, frente a árboles verdes.',
     },
   },
+  halluxRigidus: {
+    src: '/images/blog/hallux-rigidus.jpg',
+    alt: {
+      en: 'Close-up of a bare foot on a rug, with the big toe in sharp focus.',
+      es: 'Primer plano de un pie descalzo sobre un tapete, con el dedo gordo bien enfocado.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
