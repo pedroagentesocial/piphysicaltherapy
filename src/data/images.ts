@@ -540,6 +540,13 @@ export const blogImages = {
       es: 'Un dibujo antiguo de un libro de anatomía del sacro, con el pequeño coxis dibujado debajo y las inserciones de los músculos señaladas.',
     },
   },
+  patellarTendonTear: {
+    src: '/images/blog/patellar-tendon-tear.jpg',
+    alt: {
+      en: 'A woman sitting on bleachers next to a basketball, wearing a hinged brace on her knee and drinking from a water bottle.',
+      es: 'Una mujer sentada en unas gradas junto a un balón de básquetbol, con una rodillera articulada y tomando agua de una botella.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
