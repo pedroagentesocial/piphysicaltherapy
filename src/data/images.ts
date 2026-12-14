@@ -519,6 +519,13 @@ export const blogImages = {
       es: 'La mano derecha de una persona apoyada abierta, con los dedos un poco separados, sobre un libro negro y un fondo oscuro.',
     },
   },
+  golfersElbow: {
+    src: '/images/blog/golfers-elbow.jpg',
+    alt: {
+      en: 'A golfer in a teal shirt finishing a drive with both elbows bent and the club over his shoulder, in front of green trees.',
+      es: 'Un golfista con camisa verde azulada terminando un golpe de salida, con los dos codos doblados y el palo sobre el hombro, frente a árboles verdes.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
