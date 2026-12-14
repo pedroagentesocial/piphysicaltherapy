@@ -547,6 +547,13 @@ export const blogImages = {
       es: 'Una mujer sentada en unas gradas junto a un balón de básquetbol, con una rodillera articulada y tomando agua de una botella.',
     },
   },
+  jointHypermobility: {
+    src: '/images/blog/joint-hypermobility.jpg',
+    alt: {
+      en: 'A hand pressing the tip of the thumb on a white surface, with the thumb joint bending far backward.',
+      es: 'Una mano apoyando la punta del pulgar sobre una superficie blanca, con la articulación del pulgar doblada muy hacia atrás.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
