@@ -561,6 +561,13 @@ export const blogImages = {
       es: 'Dos pies descalzos parados sobre musgo y hojas de pino, vistos desde arriba, con los jeans doblados.',
     },
   },
+  exerciseDuringPregnancy: {
+    src: '/images/blog/exercise-during-pregnancy.jpg',
+    alt: {
+      en: 'A pregnant woman in a white dress holding her belly on a sunny, tree-lined path.',
+      es: 'Una mujer embarazada con vestido blanco sosteniendo su vientre en un sendero soleado rodeado de árboles.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
