@@ -568,6 +568,13 @@ export const blogImages = {
       es: 'Una mujer embarazada con vestido blanco sosteniendo su vientre en un sendero soleado rodeado de árboles.',
     },
   },
+  sarcopenia: {
+    src: '/images/blog/sarcopenia.jpg',
+    alt: {
+      en: 'An older man with a white beard sitting on a leg press machine in a gym, talking with a trainer.',
+      es: 'Un hombre mayor de barba blanca sentado en una máquina de prensa de piernas en un gimnasio, hablando con un entrenador.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
