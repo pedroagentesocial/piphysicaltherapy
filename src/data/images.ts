@@ -582,6 +582,13 @@ export const blogImages = {
       es: 'Una mujer joven mirándose la cara en un pequeño espejo de mano redondo, sobre un fondo oscuro y borroso.',
     },
   },
+  cancerRelatedFatigue: {
+    src: '/images/blog/cancer-related-fatigue.jpg',
+    alt: {
+      en: 'A woman with glasses and a patterned headscarf sitting in the grass outdoors, looking off to the side.',
+      es: 'Una mujer con lentes y un pañuelo estampado en la cabeza sentada en el pasto al aire libre, mirando hacia un lado.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
