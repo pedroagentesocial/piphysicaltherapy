@@ -575,6 +575,13 @@ export const blogImages = {
       es: 'Un hombre mayor de barba blanca sentado en una máquina de prensa de piernas en un gimnasio, hablando con un entrenador.',
     },
   },
+  bellsPalsy: {
+    src: '/images/blog/bells-palsy.jpg',
+    alt: {
+      en: 'A young woman looking at her face in a small round hand mirror, against a dark blurred background.',
+      es: 'Una mujer joven mirándose la cara en un pequeño espejo de mano redondo, sobre un fondo oscuro y borroso.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
