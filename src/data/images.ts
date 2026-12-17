@@ -596,6 +596,13 @@ export const blogImages = {
       es: 'Una mujer joven de pie junto a una carriola con un bebé dormido en un camino tranquilo rodeado de árboles, con luz cálida de la tarde.',
     },
   },
+  copdPulmonaryRehab: {
+    src: '/images/blog/copd-pulmonary-rehab.jpg',
+    alt: {
+      en: 'A smiling older woman in a pink shirt stretching her arms out during a group exercise class in a tree-lined park.',
+      es: 'Una mujer mayor sonriente con blusa rosa estirando los brazos durante una clase de ejercicio en grupo en un parque con árboles.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
