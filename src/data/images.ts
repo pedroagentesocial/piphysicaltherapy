@@ -589,6 +589,13 @@ export const blogImages = {
       es: 'Una mujer con lentes y un pañuelo estampado en la cabeza sentada en el pasto al aire libre, mirando hacia un lado.',
     },
   },
+  exerciseAfterChildbirth: {
+    src: '/images/blog/postpartum-exercise.jpg',
+    alt: {
+      en: 'A young woman standing beside a stroller with a sleeping baby on a quiet road lined with trees in warm evening light.',
+      es: 'Una mujer joven de pie junto a una carriola con un bebé dormido en un camino tranquilo rodeado de árboles, con luz cálida de la tarde.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
