@@ -610,6 +610,13 @@ export const blogImages = {
       es: 'Las piernas de un hombre con tenis para correr, shorts negros y calcetas azul marino hasta la rodilla, parado en una pierna con el otro pie levantado hacia atrás contra una pared de ladrillo.',
     },
   },
+  rheumatoidArthritisExercise: {
+    src: '/images/blog/rheumatoid-arthritis-exercise.jpg',
+    alt: {
+      en: 'An older woman in a visor and purple leggings doing a squat outdoors with a resistance band around her thighs, with trees behind her.',
+      es: 'Una mujer mayor con visera y mallas moradas haciendo una sentadilla al aire libre con una banda elástica alrededor de los muslos, con árboles detrás.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
