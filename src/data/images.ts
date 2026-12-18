@@ -603,6 +603,13 @@ export const blogImages = {
       es: 'Una mujer mayor sonriente con blusa rosa estirando los brazos durante una clase de ejercicio en grupo en un parque con árboles.',
     },
   },
+  calfStrain: {
+    src: '/images/blog/calf-strain.jpg',
+    alt: {
+      en: 'The legs of a man in running shoes, black shorts and navy knee-high socks, standing on one leg with the other foot raised behind him against a brick wall.',
+      es: 'Las piernas de un hombre con tenis para correr, shorts negros y calcetas azul marino hasta la rodilla, parado en una pierna con el otro pie levantado hacia atrás contra una pared de ladrillo.',
+    },
+  },
 } as const satisfies Record<string, LocalImage>;
 
 /** Any key a blog post may use: a site image or a blog-only photo. */
